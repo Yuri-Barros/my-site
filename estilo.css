@@ -1,0 +1,162 @@
+/* Configurações Gerais e Paleta de Cores */
+:root {
+    --azul-escuro: #0a192f;
+    --azul-marinho: #112240;
+    --azul-medio: #1d4ed8;
+    --azul-claro: #38bdf8;
+    --azul-fundo: #f0f7ff;
+    --dourado: #eab308;
+    --texto-escuro: #1e293b;
+    --branco: #ffffff;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: var(--azul-fundo);
+    color: var(--texto-escuro);
+    line-height: 1.6;
+}
+
+/* Cabeçalho */
+header {
+    background: linear-gradient(135deg, var(--azul-escuro) 0%, #1e3a8a 100%);
+    color: var(--branco);
+    text-align: center;
+    padding: 40px 20px;
+    border-bottom: 5px solid var(--dourado);
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.2);
+}
+
+header h1 {
+    font-size: 2.5rem;
+    color: var(--azul-claro);
+    text-transform: uppercase;
+    letter-spacing: 2px;
+    margin-bottom: 10px;
+}
+
+header h2 {
+    font-size: 1.1rem;
+    font-weight: 400;
+    color: #cbd5e1;
+    max-width: 700px;
+    margin: 0 auto 25px auto;
+}
+
+header img {
+    max-width: 240px;
+    border-radius: 10px;
+    border: 3px solid var(--dourado);
+    box-shadow: 0 8px 16px rgba(0, 0, 0, 0.4);
+    transition: transform 0.3s ease;
+}
+
+header img:hover {
+    transform: scale(1.03);
+}
+
+/* Estrutura Principal e Cartões (Sections) */
+main, body > section {
+    max-width: 900px;
+    margin: 25px auto;
+    padding: 0 15px;
+}
+
+section {
+    background-color: var(--branco);
+    padding: 25px 30px;
+    margin-bottom: 25px;
+    border-radius: 12px;
+    box-shadow: 0 4px 10px rgba(10, 25, 47, 0.08);
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+section:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 6px 15px rgba(10, 25, 47, 0.12);
+}
+
+/* Títulos das Seções */
+section h2 {
+    color: var(--azul-escuro);
+    font-size: 1.6rem;
+    margin-bottom: 15px;
+    padding-bottom: 8px;
+    border-bottom: 2px solid #e2e8f0;
+}
+
+p {
+    margin-bottom: 12px;
+    text-align: justify;
+}
+
+/* Listas e Links */
+ul, ol {
+    margin-left: 25px;
+    margin-bottom: 15px;
+}
+
+li {
+    margin-bottom: 8px;
+}
+
+a {
+    color: var(--azul-medio);
+    font-weight: bold;
+    text-decoration: none;
+    transition: color 0.2s ease;
+}
+
+a:hover {
+    color: var(--azul-claro);
+    text-decoration: underline;
+}
+
+/* Imagens dentro das Seções (Filmes, Personagens e Autor) */
+section img {
+    display: block;
+    max-width: 260px;
+    width: 100%;
+    height: auto;
+    margin: 15px auto 20px auto;
+    border-radius: 10px;
+    border: 3px solid var(--azul-claro);
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.15);
+}
+
+/* Rodapé */
+footer {
+    background-color: var(--azul-escuro);
+    color: #cbd5e1;
+    text-align: center;
+    padding: 25px 15px;
+    margin-top: 40px;
+    border-top: 4px solid var(--azul-claro);
+}
+
+footer p {
+    text-align: center;
+    margin-bottom: 5px;
+    font-size: 0.95rem;
+}
+
+/* Responsividade para Celulares */
+@media (max-width: 600px) {
+    header h1 {
+        font-size: 1.8rem;
+    }
+
+    section {
+        padding: 20px;
+    }
+
+    section h2 {
+        font-size: 1.3rem;
+    }
+}
